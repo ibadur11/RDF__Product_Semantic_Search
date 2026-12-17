@@ -1,0 +1,2688 @@
+@prefix ex: <http://example.org/shop/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:FoldablePhone a rdfs:Class ;
+    rdfs:subClassOf ex:Smartphone ;
+    skos:altLabel "flip phone",
+        "foldable",
+        "foldable phone",
+        "folding phone" .
+
+ex:MobileDevice a rdfs:Class ;
+    rdfs:subClassOf ex:Product ;
+    skos:altLabel "device",
+        "mobile device" .
+
+ex:Smartphone a rdfs:Class ;
+    rdfs:subClassOf ex:MobileDevice ;
+    skos:altLabel "mobile",
+        "phone",
+        "smartphone" .
+
+ex:Tablet a rdfs:Class ;
+    rdfs:subClassOf ex:MobileDevice ;
+    skos:altLabel "pad",
+        "tab",
+        "tablet" .
+
+ex:P0001 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 128GB" ;
+    ex:battery 3600 ;
+    ex:brand "Apple" ;
+    ex:price 224999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0002 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 256GB" ;
+    ex:battery 3600 ;
+    ex:brand "Apple" ;
+    ex:price 234999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0003 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 512GB" ;
+    ex:battery 3600 ;
+    ex:brand "Apple" ;
+    ex:price 244999 ;
+    ex:ram 6 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0004 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Plus 128GB" ;
+    ex:battery 4200 ;
+    ex:brand "Apple" ;
+    ex:price 249999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0005 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Plus 256GB" ;
+    ex:battery 4200 ;
+    ex:brand "Apple" ;
+    ex:price 259999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0006 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Plus 512GB" ;
+    ex:battery 4200 ;
+    ex:brand "Apple" ;
+    ex:price 274999 ;
+    ex:ram 6 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0007 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro 128GB" ;
+    ex:battery 4400 ;
+    ex:brand "Apple" ;
+    ex:price 284999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0008 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro 256GB" ;
+    ex:battery 4400 ;
+    ex:brand "Apple" ;
+    ex:price 294999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0009 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro 512GB" ;
+    ex:battery 4400 ;
+    ex:brand "Apple" ;
+    ex:price 314999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0010 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro Max 128GB" ;
+    ex:battery 4500 ;
+    ex:brand "Apple" ;
+    ex:price 314999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0011 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro Max 256GB" ;
+    ex:battery 4500 ;
+    ex:brand "Apple" ;
+    ex:price 324999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0012 a ex:Smartphone ;
+    rdfs:label "Apple iPhone 16 Pro Max 512GB" ;
+    ex:battery 4500 ;
+    ex:brand "Apple" ;
+    ex:price 344999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0013 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24 Ultra 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Samsung" ;
+    ex:price 450000 ;
+    ex:ram 12 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0014 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24 Ultra 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Samsung" ;
+    ex:price 480000 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0015 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24+ 128GB" ;
+    ex:battery 4800 ;
+    ex:brand "Samsung" ;
+    ex:price 400000 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0016 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24+ 256GB" ;
+    ex:battery 4800 ;
+    ex:brand "Samsung" ;
+    ex:price 430000 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0017 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24 128GB" ;
+    ex:battery 4000 ;
+    ex:brand "Samsung" ;
+    ex:price 350000 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0018 a ex:Smartphone ;
+    rdfs:label "Samsung Galaxy S24 256GB" ;
+    ex:battery 4000 ;
+    ex:brand "Samsung" ;
+    ex:price 380000 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0019 a ex:Tablet ;
+    rdfs:label "Samsung Galaxy Tab Active 5 128GB" ;
+    ex:battery 5050 ;
+    ex:brand "Samsung" ;
+    ex:price 150000 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0020 a ex:Smartphone ;
+    rdfs:label "OnePlus OnePlus 12 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "OnePlus" ;
+    ex:price 219999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0021 a ex:Smartphone ;
+    rdfs:label "OnePlus OnePlus 12R 256GB" ;
+    ex:battery 4500 ;
+    ex:brand "OnePlus" ;
+    ex:price 169999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0022 a ex:Smartphone ;
+    rdfs:label "OnePlus OnePlus Open 256GB" ;
+    ex:battery 4800 ;
+    ex:brand "OnePlus" ;
+    ex:price 299999 ;
+    ex:ram 16 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0023 a ex:Tablet ;
+    rdfs:label "OnePlus OnePlus Pad 2" ;
+    ex:battery 9510 ;
+    ex:brand "OnePlus" ;
+    ex:price 104999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0024 a ex:Tablet ;
+    rdfs:label "OnePlus OnePlus Pad Pro" ;
+    ex:battery 11000 ;
+    ex:brand "OnePlus" ;
+    ex:price 169999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0025 a ex:Smartphone ;
+    rdfs:label "Vivo X200 128GB" ;
+    ex:battery 6000 ;
+    ex:brand "Vivo" ;
+    ex:price 199999 ;
+    ex:ram 12 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0026 a ex:Smartphone ;
+    rdfs:label "Vivo X200 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Vivo" ;
+    ex:price 219999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0027 a ex:Smartphone ;
+    rdfs:label "Vivo X200 Pro 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Vivo" ;
+    ex:price 229999 ;
+    ex:ram 16 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0028 a ex:Smartphone ;
+    rdfs:label "Vivo X200 Pro 512GB" ;
+    ex:battery 6000 ;
+    ex:brand "Vivo" ;
+    ex:price 249999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0029 a ex:Smartphone ;
+    rdfs:label "Vivo X200 Pro Mini 256GB" ;
+    ex:battery 5700 ;
+    ex:brand "Vivo" ;
+    ex:price 189999 ;
+    ex:ram 16 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0030 a ex:Smartphone ;
+    rdfs:label "Vivo V40e 128GB" ;
+    ex:battery 4100 ;
+    ex:brand "Vivo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0031 a ex:Smartphone ;
+    rdfs:label "Vivo Y200 GT 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Vivo" ;
+    ex:price 69999 ;
+    ex:ram 12 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0032 a ex:Smartphone ;
+    rdfs:label "Vivo T3 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Vivo" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0033 a ex:Smartphone ;
+    rdfs:label "Vivo Y100 5G 128GB" ;
+    ex:battery 4500 ;
+    ex:brand "Vivo" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0034 a ex:Smartphone ;
+    rdfs:label "Vivo S18 Pro 256GB" ;
+    ex:battery 4700 ;
+    ex:brand "Vivo" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0035 a ex:Smartphone ;
+    rdfs:label "Vivo V30 Pro 128GB" ;
+    ex:battery 4500 ;
+    ex:brand "Vivo" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0036 a ex:Smartphone ;
+    rdfs:label "Vivo iQOO 12 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Vivo" ;
+    ex:price 109999 ;
+    ex:ram 16 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0037 a ex:Tablet ;
+    rdfs:label "Vivo Pad 4 Pro 256GB" ;
+    ex:battery 8040 ;
+    ex:brand "Vivo" ;
+    ex:price 94999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0038 a ex:Tablet ;
+    rdfs:label "iQOO Pad 2 256GB" ;
+    ex:battery 8040 ;
+    ex:brand "iQOO" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0039 a ex:Tablet ;
+    rdfs:label "iQOO Pad 2 Pro 256GB" ;
+    ex:battery 8040 ;
+    ex:brand "iQOO" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0040 a ex:Smartphone ;
+    rdfs:label "Oppo Find X8 Pro 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 249999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0041 a ex:Smartphone ;
+    rdfs:label "Oppo Find X8 256GB" ;
+    ex:battery 4800 ;
+    ex:brand "Oppo" ;
+    ex:price 199999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0042 a ex:Smartphone ;
+    rdfs:label "Oppo Reno13 F 4G 256GB" ;
+    ex:battery 5800 ;
+    ex:brand "Oppo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0043 a ex:Smartphone ;
+    rdfs:label "Oppo Reno13 F 256GB" ;
+    ex:battery 5800 ;
+    ex:brand "Oppo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0044 a ex:Smartphone ;
+    rdfs:label "Oppo Reno13 Pro 512GB" ;
+    ex:battery 5800 ;
+    ex:brand "Oppo" ;
+    ex:price 129999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2025 .
+
+ex:P0045 a ex:Smartphone ;
+    rdfs:label "Oppo Reno13 256GB" ;
+    ex:battery 5600 ;
+    ex:brand "Oppo" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0046 a ex:Smartphone ;
+    rdfs:label "Oppo Reno12 F 4G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0047 a ex:Smartphone ;
+    rdfs:label "Oppo Reno12 F 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0048 a ex:Smartphone ;
+    rdfs:label "Oppo Reno12 Pro 512GB" ;
+    ex:battery 4600 ;
+    ex:brand "Oppo" ;
+    ex:price 119999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0049 a ex:Smartphone ;
+    rdfs:label "Oppo Reno12 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0050 a ex:Smartphone ;
+    rdfs:label "Oppo Reno11 F 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0051 a ex:Smartphone ;
+    rdfs:label "Oppo Reno11 Pro 512GB" ;
+    ex:battery 4600 ;
+    ex:brand "Oppo" ;
+    ex:price 109999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0052 a ex:Smartphone ;
+    rdfs:label "Oppo A5 Pro 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Oppo" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0053 a ex:Smartphone ;
+    rdfs:label "Oppo A5 Pro 512GB" ;
+    ex:battery 6000 ;
+    ex:brand "Oppo" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0054 a ex:Smartphone ;
+    rdfs:label "Oppo A80 256GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0055 a ex:Smartphone ;
+    rdfs:label "Oppo A3 4G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 59999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0056 a ex:Smartphone ;
+    rdfs:label "Oppo A3x 4G 128GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 64999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0057 a ex:Smartphone ;
+    rdfs:label "Oppo A3x 4G 256GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0058 a ex:Smartphone ;
+    rdfs:label "Oppo A3 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 59999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0059 a ex:Smartphone ;
+    rdfs:label "Oppo A3x 128GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 64999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0060 a ex:Smartphone ;
+    rdfs:label "Oppo A3x 256GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0061 a ex:Smartphone ;
+    rdfs:label "Oppo A60 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0062 a ex:Smartphone ;
+    rdfs:label "Oppo A60 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 74999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0063 a ex:Smartphone ;
+    rdfs:label "Oppo K12 Plus 256GB" ;
+    ex:battery 6400 ;
+    ex:brand "Oppo" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0064 a ex:Smartphone ;
+    rdfs:label "Oppo K12 Plus 512GB" ;
+    ex:battery 6400 ;
+    ex:brand "Oppo" ;
+    ex:price 119999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0065 a ex:Smartphone ;
+    rdfs:label "Oppo F27 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0066 a ex:Smartphone ;
+    rdfs:label "Oppo F27 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 84999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0067 a ex:Smartphone ;
+    rdfs:label "Oppo F27 Pro+ 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0068 a ex:Smartphone ;
+    rdfs:label "Oppo F27 Pro+ 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0069 a ex:Tablet ;
+    rdfs:label "Oppo Pad 3 128GB" ;
+    ex:battery 9510 ;
+    ex:brand "Oppo" ;
+    ex:price 99999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0070 a ex:Tablet ;
+    rdfs:label "Oppo Pad 3 256GB" ;
+    ex:battery 9510 ;
+    ex:brand "Oppo" ;
+    ex:price 109999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0071 a ex:Tablet ;
+    rdfs:label "Oppo Pad 3 Pro 256GB" ;
+    ex:battery 9510 ;
+    ex:brand "Oppo" ;
+    ex:price 119999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0072 a ex:Tablet ;
+    rdfs:label "Oppo Pad 3 Pro 512GB" ;
+    ex:battery 9510 ;
+    ex:brand "Oppo" ;
+    ex:price 129999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0073 a ex:Smartphone ;
+    rdfs:label "Oppo Find X7 Ultra 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 199999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0074 a ex:Smartphone ;
+    rdfs:label "Oppo Find X7 Ultra 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 219999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0075 a ex:Smartphone ;
+    rdfs:label "Oppo Find X7 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 179999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0076 a ex:Smartphone ;
+    rdfs:label "Oppo Find X7 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Oppo" ;
+    ex:price 199999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0077 a ex:Smartphone ;
+    rdfs:label "Oppo A40 128GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 39999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0078 a ex:Smartphone ;
+    rdfs:label "Oppo A40 256GB" ;
+    ex:battery 5100 ;
+    ex:brand "Oppo" ;
+    ex:price 44999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0079 a ex:Smartphone ;
+    rdfs:label "Realme GT 7 Pro 128GB" ;
+    ex:battery 6500 ;
+    ex:brand "Realme" ;
+    ex:price 139999 ;
+    ex:ram 12 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0080 a ex:Smartphone ;
+    rdfs:label "Realme GT 7 Pro 256GB" ;
+    ex:battery 6500 ;
+    ex:brand "Realme" ;
+    ex:price 149999 ;
+    ex:ram 16 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0081 a ex:Smartphone ;
+    rdfs:label "Realme 14 Pro+ 5G 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Realme" ;
+    ex:price 94999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0082 a ex:Smartphone ;
+    rdfs:label "Realme 14 Pro+ 5G 512GB" ;
+    ex:battery 6000 ;
+    ex:brand "Realme" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2025 .
+
+ex:P0083 a ex:Smartphone ;
+    rdfs:label "Realme 14 Pro 5G 128GB" ;
+    ex:battery 5800 ;
+    ex:brand "Realme" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2025 .
+
+ex:P0084 a ex:Smartphone ;
+    rdfs:label "Realme 14 Pro 5G 256GB" ;
+    ex:battery 5800 ;
+    ex:brand "Realme" ;
+    ex:price 84999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0085 a ex:Smartphone ;
+    rdfs:label "Realme 14x 5G 128GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 64999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2025 .
+
+ex:P0086 a ex:Smartphone ;
+    rdfs:label "Realme 14x 5G 256GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0087 a ex:Smartphone ;
+    rdfs:label "Realme 13+ 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0088 a ex:Smartphone ;
+    rdfs:label "Realme 13+ 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 64999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0089 a ex:Smartphone ;
+    rdfs:label "Realme 13 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 49999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0090 a ex:Smartphone ;
+    rdfs:label "Realme 13 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0091 a ex:Smartphone ;
+    rdfs:label "Realme 13 Pro 5G 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 74999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0092 a ex:Smartphone ;
+    rdfs:label "Realme 13 Pro 5G 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 79999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0093 a ex:Smartphone ;
+    rdfs:label "Realme 13 Pro+ 5G 256GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 94999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0094 a ex:Smartphone ;
+    rdfs:label "Realme 13 Pro+ 5G 512GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 99999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0095 a ex:Smartphone ;
+    rdfs:label "Realme P1 Speed 5G 128GB" ;
+    ex:battery 5100 ;
+    ex:brand "Realme" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0096 a ex:Smartphone ;
+    rdfs:label "Realme P1 Speed 5G 256GB" ;
+    ex:battery 5100 ;
+    ex:brand "Realme" ;
+    ex:price 59999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0097 a ex:Smartphone ;
+    rdfs:label "Realme P2 Pro 5G 256GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0098 a ex:Smartphone ;
+    rdfs:label "Realme P2 Pro 5G 512GB" ;
+    ex:battery 5500 ;
+    ex:brand "Realme" ;
+    ex:price 94999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0099 a ex:Smartphone ;
+    rdfs:label "Realme P1 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 44999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0100 a ex:Smartphone ;
+    rdfs:label "Realme P1 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 49999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0101 a ex:Smartphone ;
+    rdfs:label "Realme P1 Pro 5G 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0102 a ex:Smartphone ;
+    rdfs:label "Realme P1 Pro 5G 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 64999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0103 a ex:Smartphone ;
+    rdfs:label "Realme Narzo 70 Turbo 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0104 a ex:Smartphone ;
+    rdfs:label "Realme Narzo 70 Turbo 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0105 a ex:Smartphone ;
+    rdfs:label "Realme Narzo N61 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0106 a ex:Smartphone ;
+    rdfs:label "Realme Narzo N63 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 37999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0107 a ex:Smartphone ;
+    rdfs:label "Realme Narzo N65 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 47999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0108 a ex:Smartphone ;
+    rdfs:label "Realme Narzo 70 5G 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 52999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0109 a ex:Smartphone ;
+    rdfs:label "Realme C75 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 37999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0110 a ex:Smartphone ;
+    rdfs:label "Realme C75 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 42999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0111 a ex:Smartphone ;
+    rdfs:label "Realme C61 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 32999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0112 a ex:Smartphone ;
+    rdfs:label "Realme C67 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0113 a ex:Smartphone ;
+    rdfs:label "Realme C67 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 44999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0114 a ex:Smartphone ;
+    rdfs:label "Realme C65 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 37999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0115 a ex:Smartphone ;
+    rdfs:label "Realme C65 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 42999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0116 a ex:Smartphone ;
+    rdfs:label "Realme C63 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 36999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0117 a ex:Smartphone ;
+    rdfs:label "Realme Note 60x 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 47999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0118 a ex:Smartphone ;
+    rdfs:label "Realme Note 60 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 49999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0119 a ex:Smartphone ;
+    rdfs:label "Realme Note 60 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0120 a ex:Smartphone ;
+    rdfs:label "Realme Note 50 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 42999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0121 a ex:Smartphone ;
+    rdfs:label "Realme GT 7 128GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 124999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0122 a ex:Smartphone ;
+    rdfs:label "Realme GT 7 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Realme" ;
+    ex:price 139999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0123 a ex:Smartphone ;
+    rdfs:label "Realme Neo 7 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0124 a ex:Smartphone ;
+    rdfs:label "Realme Neo 7 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Realme" ;
+    ex:price 94999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0125 a ex:Smartphone ;
+    rdfs:label "Realme P2 Pro 5G 128GB" ;
+    ex:battery 5100 ;
+    ex:brand "Realme" ;
+    ex:price 84999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0126 a ex:Tablet ;
+    rdfs:label "Realme TechLife Pad Neo 64GB" ;
+    ex:battery 7200 ;
+    ex:brand "Realme" ;
+    ex:price 59999 ;
+    ex:ram 4 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0127 a ex:Tablet ;
+    rdfs:label "Realme TechLife Pad Neo 128GB" ;
+    ex:battery 7200 ;
+    ex:brand "Realme" ;
+    ex:price 64999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0128 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 15 Pro 256GB" ;
+    ex:battery 6100 ;
+    ex:brand "Xiaomi" ;
+    ex:price 199999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0129 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 15 Pro 512GB" ;
+    ex:battery 6100 ;
+    ex:brand "Xiaomi" ;
+    ex:price 219999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0130 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 15 Pro 1TB" ;
+    ex:battery 6100 ;
+    ex:brand "Xiaomi" ;
+    ex:price 239999 ;
+    ex:ram 16 ;
+    ex:storage 1024 ;
+    ex:year 2024 .
+
+ex:P0131 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 15 256GB" ;
+    ex:battery 5400 ;
+    ex:brand "Xiaomi" ;
+    ex:price 179999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0132 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 15 512GB" ;
+    ex:battery 5400 ;
+    ex:brand "Xiaomi" ;
+    ex:price 199999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0133 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 14T Pro 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 169999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0134 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 14T Pro 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 189999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0135 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 14T Pro 1TB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 209999 ;
+    ex:ram 12 ;
+    ex:storage 1024 ;
+    ex:year 2024 .
+
+ex:P0136 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 14T 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 149999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0137 a ex:Smartphone ;
+    rdfs:label "Xiaomi Xiaomi 14T 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 169999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0138 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro+ 5G 128GB" ;
+    ex:battery 5110 ;
+    ex:brand "Xiaomi" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0139 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro+ 5G 256GB" ;
+    ex:battery 5110 ;
+    ex:brand "Xiaomi" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0140 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro+ 5G 512GB" ;
+    ex:battery 5110 ;
+    ex:brand "Xiaomi" ;
+    ex:price 109999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0141 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro 5G 128GB" ;
+    ex:battery 5500 ;
+    ex:brand "Xiaomi" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0142 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro 5G 256GB" ;
+    ex:battery 5500 ;
+    ex:brand "Xiaomi" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0143 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro 4G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0144 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 Pro 4G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0145 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0146 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0147 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 4G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 49999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0148 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi Note 14 4G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0149 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi 14C 5G 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 39999 ;
+    ex:ram 4 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0150 a ex:Smartphone ;
+    rdfs:label "Xiaomi Redmi 14C 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Xiaomi" ;
+    ex:price 44999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0151 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Fusion 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 139999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0152 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Fusion 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 159999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0153 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Pro 128GB" ;
+    ex:battery 4500 ;
+    ex:brand "Motorola" ;
+    ex:price 169999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0154 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Pro 256GB" ;
+    ex:battery 4500 ;
+    ex:brand "Motorola" ;
+    ex:price 189999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0155 a ex:Smartphone ;
+    rdfs:label "Motorola One Vision 3 128GB" ;
+    ex:battery 3500 ;
+    ex:brand "Motorola" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0156 a ex:Smartphone ;
+    rdfs:label "Motorola One Vision 3 256GB" ;
+    ex:battery 3500 ;
+    ex:brand "Motorola" ;
+    ex:price 44999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0157 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Lite 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0158 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Lite 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 64999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0159 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G75 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0160 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G75 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 99999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0161 a ex:Smartphone ;
+    rdfs:label "Motorola Moto S50 128GB" ;
+    ex:battery 4500 ;
+    ex:brand "Motorola" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0162 a ex:Smartphone ;
+    rdfs:label "Motorola Moto S50 256GB" ;
+    ex:battery 4500 ;
+    ex:brand "Motorola" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0163 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Neo 256GB" ;
+    ex:battery 4310 ;
+    ex:brand "Motorola" ;
+    ex:price 99999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0164 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Neo 512GB" ;
+    ex:battery 4310 ;
+    ex:brand "Motorola" ;
+    ex:price 109999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0165 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G55 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0166 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G55 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0167 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G35 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 49999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0168 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G35 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0169 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G45 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0170 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G45 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0171 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 256GB" ;
+    ex:battery 4700 ;
+    ex:brand "Motorola" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0172 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 512GB" ;
+    ex:battery 4700 ;
+    ex:brand "Motorola" ;
+    ex:price 119999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0173 a ex:FoldablePhone ;
+    rdfs:label "Motorola Razr 50 Ultra 512GB" ;
+    ex:battery 4000 ;
+    ex:brand "Motorola" ;
+    ex:price 249999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0174 a ex:FoldablePhone ;
+    rdfs:label "Motorola Razr 50 256GB" ;
+    ex:battery 3800 ;
+    ex:brand "Motorola" ;
+    ex:price 199999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0175 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G85 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0176 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G85 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0177 a ex:Smartphone ;
+    rdfs:label "Motorola S50 Neo 256GB" ;
+    ex:battery 4300 ;
+    ex:brand "Motorola" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0178 a ex:Smartphone ;
+    rdfs:label "Motorola S50 Neo 512GB" ;
+    ex:battery 4300 ;
+    ex:brand "Motorola" ;
+    ex:price 79999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0179 a ex:Smartphone ;
+    rdfs:label "Motorola Moto E14 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 29999 ;
+    ex:ram 4 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0180 a ex:Smartphone ;
+    rdfs:label "Motorola Moto E14 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 34999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0181 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 256GB" ;
+    ex:battery 4700 ;
+    ex:brand "Motorola" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0182 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 512GB" ;
+    ex:battery 4700 ;
+    ex:brand "Motorola" ;
+    ex:price 119999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0183 a ex:Smartphone ;
+    rdfs:label "Motorola Moto X50 Ultra 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 299999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0184 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G Stylus 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0185 a ex:Smartphone ;
+    rdfs:label "Motorola Moto G Stylus 5G 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0186 a ex:Smartphone ;
+    rdfs:label "Motorola Edge 50 Ultra 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Motorola" ;
+    ex:price 299999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0187 a ex:Smartphone ;
+    rdfs:label "Huawei Pura 70" ;
+    ex:battery 4900 ;
+    ex:brand "Huawei" ;
+    ex:price 169999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0188 a ex:Smartphone ;
+    rdfs:label "Huawei Pura 70 Pro" ;
+    ex:battery 5050 ;
+    ex:brand "Huawei" ;
+    ex:price 189999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0189 a ex:Smartphone ;
+    rdfs:label "Huawei Pura 70 Pro+" ;
+    ex:battery 5050 ;
+    ex:brand "Huawei" ;
+    ex:price 209999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0190 a ex:Smartphone ;
+    rdfs:label "Huawei Pura 70 Ultra" ;
+    ex:battery 5200 ;
+    ex:brand "Huawei" ;
+    ex:price 229999 ;
+    ex:ram 16 ;
+    ex:year 2024 .
+
+ex:P0191 a ex:Smartphone ;
+    rdfs:label "Huawei Mate 70" ;
+    ex:battery 4900 ;
+    ex:brand "Huawei" ;
+    ex:price 179999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0192 a ex:Smartphone ;
+    rdfs:label "Huawei Mate 70 Pro" ;
+    ex:battery 5000 ;
+    ex:brand "Huawei" ;
+    ex:price 199999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0193 a ex:Smartphone ;
+    rdfs:label "Huawei Mate 70 Pro+" ;
+    ex:battery 5000 ;
+    ex:brand "Huawei" ;
+    ex:price 219999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0194 a ex:Smartphone ;
+    rdfs:label "Huawei Mate X6" ;
+    ex:battery 4800 ;
+    ex:brand "Huawei" ;
+    ex:price 349999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0195 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 12" ;
+    ex:battery 4500 ;
+    ex:brand "Huawei" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0196 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 12 Pro" ;
+    ex:battery 4500 ;
+    ex:brand "Huawei" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0197 a ex:Smartphone ;
+    rdfs:label "Huawei Mate XT 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Huawei" ;
+    ex:price 359999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0198 a ex:Smartphone ;
+    rdfs:label "Huawei Mate XT 512GB" ;
+    ex:battery 5000 ;
+    ex:brand "Huawei" ;
+    ex:price 389999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0199 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 13 256GB" ;
+    ex:battery 4600 ;
+    ex:brand "Huawei" ;
+    ex:price 94999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0200 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 13 512GB" ;
+    ex:battery 4600 ;
+    ex:brand "Huawei" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0201 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 13 Pro 256GB" ;
+    ex:battery 4600 ;
+    ex:brand "Huawei" ;
+    ex:price 119999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0202 a ex:Smartphone ;
+    rdfs:label "Huawei Nova 13 Pro 512GB" ;
+    ex:battery 4600 ;
+    ex:brand "Huawei" ;
+    ex:price 134999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0203 a ex:Smartphone ;
+    rdfs:label "Sony Xperia 1 VI 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Sony" ;
+    ex:price 469999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0204 a ex:Smartphone ;
+    rdfs:label "Sony Xperia 5 VI 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Sony" ;
+    ex:price 349999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0205 a ex:Smartphone ;
+    rdfs:label "Sony Xperia 10 VI 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Sony" ;
+    ex:price 209999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0206 a ex:Tablet ;
+    rdfs:label "Huawei MatePad Pro 12.2 512GB" ;
+    ex:battery 10100 ;
+    ex:brand "Huawei" ;
+    ex:price 161500 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0207 a ex:Tablet ;
+    rdfs:label "Huawei MatePad Pro 13.2 512GB" ;
+    ex:battery 10100 ;
+    ex:brand "Huawei" ;
+    ex:price 197000 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0208 a ex:Smartphone ;
+    rdfs:label "Google Pixel 8a 128GB" ;
+    ex:battery 4385 ;
+    ex:brand "Google" ;
+    ex:price 149999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0209 a ex:Smartphone ;
+    rdfs:label "Google Pixel 9 128GB" ;
+    ex:battery 4600 ;
+    ex:brand "Google" ;
+    ex:price 189999 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0210 a ex:Smartphone ;
+    rdfs:label "Google Pixel 9 Pro 256GB" ;
+    ex:battery 5050 ;
+    ex:brand "Google" ;
+    ex:price 259999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0211 a ex:Smartphone ;
+    rdfs:label "Google Pixel 9 Pro XL 512GB" ;
+    ex:battery 5250 ;
+    ex:brand "Google" ;
+    ex:price 299999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0212 a ex:FoldablePhone ;
+    rdfs:label "Google Pixel 9 Pro Fold 512GB" ;
+    ex:battery 5500 ;
+    ex:brand "Google" ;
+    ex:price 399999 ;
+    ex:ram 16 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0213 a ex:Smartphone ;
+    rdfs:label "Tecno Spark Go 1S 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 27999 ;
+    ex:ram 4 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0214 a ex:Tablet ;
+    rdfs:label "Tecno Megapad 11 256GB" ;
+    ex:battery 8000 ;
+    ex:brand "Tecno" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0215 a ex:Smartphone ;
+    rdfs:label "Tecno Pop 9 4G 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 22999 ;
+    ex:ram 3 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0216 a ex:Tablet ;
+    rdfs:label "Tecno Megapad 128GB" ;
+    ex:battery 7500 ;
+    ex:brand "Tecno" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0217 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30S 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0218 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 30C 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0219 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 30 5G 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 42999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0220 a ex:Smartphone ;
+    rdfs:label "Tecno Pop 9 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 21999 ;
+    ex:ram 3 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0221 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 30 Pro 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0222 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 30 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 34999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0223 a ex:FoldablePhone ;
+    rdfs:label "Tecno Phantom V Fold2 512GB" ;
+    ex:battery 5500 ;
+    ex:brand "Tecno" ;
+    ex:price 399999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0224 a ex:FoldablePhone ;
+    rdfs:label "Tecno Phantom V Flip2 256GB" ;
+    ex:battery 4300 ;
+    ex:brand "Tecno" ;
+    ex:price 159999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0225 a ex:Smartphone ;
+    rdfs:label "Tecno Pova 6 Neo 5G 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Tecno" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0226 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 30C 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 32999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0227 a ex:Smartphone ;
+    rdfs:label "Tecno Spark Go 1 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 22999 ;
+    ex:ram 3 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0228 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30S Pro 512GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 159999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0229 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20P 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 37999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0230 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20 Pro 5G 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0231 a ex:Smartphone ;
+    rdfs:label "Tecno Pova 6 Neo 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Tecno" ;
+    ex:price 55999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0232 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30 Premier 512GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 179999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0233 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30 Pro 512GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 129999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0234 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0235 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 30 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0236 a ex:Smartphone ;
+    rdfs:label "Tecno Pova 6 Pro 512GB" ;
+    ex:battery 6000 ;
+    ex:brand "Tecno" ;
+    ex:price 159999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0237 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20 Pro+ 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0238 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20 Pro 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0239 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 34999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0240 a ex:Smartphone ;
+    rdfs:label "Tecno Spark 20C 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 32999 ;
+    ex:ram 4 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0241 a ex:Smartphone ;
+    rdfs:label "Tecno Spark Go 2024 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 22999 ;
+    ex:ram 3 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0242 a ex:Smartphone ;
+    rdfs:label "Tecno Pop 8 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 21999 ;
+    ex:ram 3 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0243 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20s Pro 5G 512GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 159999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0244 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20s Pro 256GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 129999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0245 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20s 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0246 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20 Premier 512GB" ;
+    ex:battery 5200 ;
+    ex:brand "Tecno" ;
+    ex:price 149999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0247 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20 Pro 5G 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0248 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20 Pro 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0249 a ex:Smartphone ;
+    rdfs:label "Tecno Camon 20 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "Tecno" ;
+    ex:price 69999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0250 a ex:Smartphone ;
+    rdfs:label "Tecno Pova 5G 512GB" ;
+    ex:battery 6000 ;
+    ex:brand "Tecno" ;
+    ex:price 119999 ;
+    ex:ram 8 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+
+ex:P0251 a ex:Smartphone ;
+    rdfs:label "Tecno Pova 5 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "Tecno" ;
+    ex:price 59999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0252 a ex:Tablet ;
+    rdfs:label "Infinix Xpad" ;
+    ex:battery 7000 ;
+    ex:brand "Infinix" ;
+    ex:price 54999 ;
+    ex:ram 6 ;
+    ex:year 2024 .
+
+ex:P0253 a ex:Tablet ;
+    rdfs:label "Infinix Xpad 5G" ;
+    ex:battery 8000 ;
+    ex:brand "Infinix" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0254 a ex:Tablet ;
+    rdfs:label "Infinix Xpad Lite" ;
+    ex:battery 6000 ;
+    ex:brand "Infinix" ;
+    ex:price 39999 ;
+    ex:ram 4 ;
+    ex:year 2024 .
+
+ex:P0255 a ex:Tablet ;
+    rdfs:label "Infinix Xpad Pro" ;
+    ex:battery 9000 ;
+    ex:brand "Infinix" ;
+    ex:price 99999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0256 a ex:Smartphone ;
+    rdfs:label "Infinix Hot 50" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:year 2024 .
+
+ex:P0257 a ex:Smartphone ;
+    rdfs:label "Infinix Hot 50i" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 32999 ;
+    ex:ram 4 ;
+    ex:year 2024 .
+
+ex:P0258 a ex:Smartphone ;
+    rdfs:label "Infinix Hot 50 5G" ;
+    ex:battery 5200 ;
+    ex:brand "Infinix" ;
+    ex:price 48999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0259 a ex:Smartphone ;
+    rdfs:label "Infinix Hot 50 Pro" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 45999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0260 a ex:Smartphone ;
+    rdfs:label "Infinix Hot 50 Pro+" ;
+    ex:battery 5300 ;
+    ex:brand "Infinix" ;
+    ex:price 64999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0261 a ex:Smartphone ;
+    rdfs:label "Infinix GT 20 Pro" ;
+    ex:battery 5500 ;
+    ex:brand "Infinix" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0262 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40X 5G" ;
+    ex:battery 5200 ;
+    ex:brand "Infinix" ;
+    ex:price 64999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0263 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40S" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 42999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0264 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40 5G" ;
+    ex:battery 5200 ;
+    ex:brand "Infinix" ;
+    ex:price 54999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0265 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40 Pro 5G" ;
+    ex:battery 5300 ;
+    ex:brand "Infinix" ;
+    ex:price 72999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0266 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40 Racing Edition" ;
+    ex:battery 5500 ;
+    ex:brand "Infinix" ;
+    ex:price 89999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0267 a ex:Smartphone ;
+    rdfs:label "Infinix Zero 40" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 69999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0268 a ex:Smartphone ;
+    rdfs:label "Infinix Zero 40 5G" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 74999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0269 a ex:FoldablePhone ;
+    rdfs:label "Infinix Zero Flip" ;
+    ex:battery 4500 ;
+    ex:brand "Infinix" ;
+    ex:price 89999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0270 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 45999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0271 a ex:Smartphone ;
+    rdfs:label "Infinix Note 40 Pro" ;
+    ex:battery 5000 ;
+    ex:brand "Infinix" ;
+    ex:price 59999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0272 a ex:Smartphone ;
+    rdfs:label "Honor Magic6" ;
+    ex:battery 5200 ;
+    ex:brand "Honor" ;
+    ex:price 219999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0273 a ex:Smartphone ;
+    rdfs:label "Honor Magic6 Pro" ;
+    ex:battery 5500 ;
+    ex:brand "Honor" ;
+    ex:price 269999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0274 a ex:Smartphone ;
+    rdfs:label "Honor Magic6 Ultimate" ;
+    ex:battery 5550 ;
+    ex:brand "Honor" ;
+    ex:price 319999 ;
+    ex:ram 16 ;
+    ex:year 2024 .
+
+ex:P0275 a ex:Smartphone ;
+    rdfs:label "Honor Magic V2" ;
+    ex:battery 5000 ;
+    ex:brand "Honor" ;
+    ex:price 389999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0276 a ex:Smartphone ;
+    rdfs:label "Honor Magic7" ;
+    ex:battery 5200 ;
+    ex:brand "Honor" ;
+    ex:price 219999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0277 a ex:Smartphone ;
+    rdfs:label "Honor Magic7 Pro" ;
+    ex:battery 5500 ;
+    ex:brand "Honor" ;
+    ex:price 269999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0278 a ex:Smartphone ;
+    rdfs:label "Honor Magic7 Ultimate" ;
+    ex:battery 5550 ;
+    ex:brand "Honor" ;
+    ex:price 319999 ;
+    ex:ram 16 ;
+    ex:year 2024 .
+
+ex:P0279 a ex:Smartphone ;
+    rdfs:label "Honor Magic V3" ;
+    ex:battery 5000 ;
+    ex:brand "Honor" ;
+    ex:price 389999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0280 a ex:Tablet ;
+    rdfs:label "Honor Pad 9" ;
+    ex:battery 8300 ;
+    ex:brand "Honor" ;
+    ex:price 84999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0281 a ex:Tablet ;
+    rdfs:label "Honor Pad 9 Pro" ;
+    ex:battery 9000 ;
+    ex:brand "Honor" ;
+    ex:price 109999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0282 a ex:Tablet ;
+    rdfs:label "Honor MagicPad 2" ;
+    ex:battery 10500 ;
+    ex:brand "Honor" ;
+    ex:price 179999 ;
+    ex:ram 16 ;
+    ex:year 2024 .
+
+ex:P0283 a ex:Tablet ;
+    rdfs:label "Honor Pad X9 Pro" ;
+    ex:battery 8000 ;
+    ex:brand "Honor" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0284 a ex:Tablet ;
+    rdfs:label "Honor Pad V9" ;
+    ex:battery 8500 ;
+    ex:brand "Honor" ;
+    ex:price 129999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0285 a ex:Tablet ;
+    rdfs:label "Honor Pad GT Pro" ;
+    ex:battery 10500 ;
+    ex:brand "Honor" ;
+    ex:price 199999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0286 a ex:Tablet ;
+    rdfs:label "Honor Pad X10" ;
+    ex:battery 8850 ;
+    ex:brand "Honor" ;
+    ex:price 74999 ;
+    ex:ram 6 ;
+    ex:year 2024 .
+
+ex:P0287 a ex:Tablet ;
+    rdfs:label "Honor Pad X10 Pro" ;
+    ex:battery 9000 ;
+    ex:brand "Honor" ;
+    ex:price 94999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0288 a ex:Tablet ;
+    rdfs:label "Honor MagicPad 3" ;
+    ex:battery 10500 ;
+    ex:brand "Honor" ;
+    ex:price 149999 ;
+    ex:ram 12 ;
+    ex:year 2024 .
+
+ex:P0289 a ex:Tablet ;
+    rdfs:label "Honor Pad V10" ;
+    ex:battery 8500 ;
+    ex:brand "Honor" ;
+    ex:price 129999 ;
+    ex:ram 8 ;
+    ex:year 2024 .
+
+ex:P0290 a ex:Smartphone ;
+    rdfs:label "POCO X6 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "POCO" ;
+    ex:price 59999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0291 a ex:Smartphone ;
+    rdfs:label "POCO X6 Pro 256GB" ;
+    ex:battery 5000 ;
+    ex:brand "POCO" ;
+    ex:price 69999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0292 a ex:Smartphone ;
+    rdfs:label "POCO F6 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "POCO" ;
+    ex:price 89999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0293 a ex:Smartphone ;
+    rdfs:label "POCO F6 Pro 256GB" ;
+    ex:battery 5160 ;
+    ex:brand "POCO" ;
+    ex:price 109999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0294 a ex:Smartphone ;
+    rdfs:label "POCO C65 64GB" ;
+    ex:battery 5000 ;
+    ex:brand "POCO" ;
+    ex:price 24999 ;
+    ex:ram 4 ;
+    ex:storage 64 ;
+    ex:year 2024 .
+
+ex:P0295 a ex:Smartphone ;
+    rdfs:label "POCO X7 128GB" ;
+    ex:battery 5000 ;
+    ex:brand "POCO" ;
+    ex:price 64999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2025 .
+
+ex:P0296 a ex:Smartphone ;
+    rdfs:label "POCO X7 Pro 256GB" ;
+    ex:battery 6000 ;
+    ex:brand "POCO" ;
+    ex:price 79999 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2025 .
+
+ex:P0297 a ex:Smartphone ;
+    rdfs:label "POCO M7 5G 128GB" ;
+    ex:battery 5110 ;
+    ex:brand "POCO" ;
+    ex:price 39999 ;
+    ex:ram 6 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0298 a ex:Tablet ;
+    rdfs:label "Poco Pad 5G 128GB" ;
+    ex:battery 10000 ;
+    ex:brand "Poco" ;
+    ex:price 66220 ;
+    ex:ram 8 ;
+    ex:storage 128 ;
+    ex:year 2024 .
+
+ex:P0299 a ex:Tablet ;
+    rdfs:label "Poco Pad 5G 256GB" ;
+    ex:battery 10000 ;
+    ex:brand "Poco" ;
+    ex:price 71220 ;
+    ex:ram 8 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0300 a ex:FoldablePhone ;
+    rdfs:label "Samsung Galaxy Z Fold6 256GB" ;
+    ex:battery 4400 ;
+    ex:brand "Samsung" ;
+    ex:price 604999 ;
+    ex:ram 12 ;
+    ex:storage 256 ;
+    ex:year 2024 .
+
+ex:P0301 a ex:FoldablePhone ;
+    rdfs:label "Samsung Galaxy Z Fold6 512GB" ;
+    ex:battery 4400 ;
+    ex:brand "Samsung" ;
+    ex:price 544999 ;
+    ex:ram 12 ;
+    ex:storage 512 ;
+    ex:year 2024 .
+

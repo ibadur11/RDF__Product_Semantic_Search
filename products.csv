@@ -1,0 +1,302 @@
+id,name,category,brand,price,ram,storage,battery,screen,year
+P0001,Apple iPhone 16 128GB,Smartphone,Apple,224999.0,6.0,128.0,3600.0,6.1,2024
+P0002,Apple iPhone 16 256GB,Smartphone,Apple,234999.0,6.0,256.0,3600.0,6.1,2024
+P0003,Apple iPhone 16 512GB,Smartphone,Apple,244999.0,6.0,512.0,3600.0,6.1,2024
+P0004,Apple iPhone 16 Plus 128GB,Smartphone,Apple,249999.0,6.0,128.0,4200.0,6.7,2024
+P0005,Apple iPhone 16 Plus 256GB,Smartphone,Apple,259999.0,6.0,256.0,4200.0,6.7,2024
+P0006,Apple iPhone 16 Plus 512GB,Smartphone,Apple,274999.0,6.0,512.0,4200.0,6.7,2024
+P0007,Apple iPhone 16 Pro 128GB,Smartphone,Apple,284999.0,6.0,128.0,4400.0,6.1,2024
+P0008,Apple iPhone 16 Pro 256GB,Smartphone,Apple,294999.0,8.0,256.0,4400.0,6.1,2024
+P0009,Apple iPhone 16 Pro 512GB,Smartphone,Apple,314999.0,8.0,512.0,4400.0,6.1,2024
+P0010,Apple iPhone 16 Pro Max 128GB,Smartphone,Apple,314999.0,6.0,128.0,4500.0,6.7,2024
+P0011,Apple iPhone 16 Pro Max 256GB,Smartphone,Apple,324999.0,8.0,256.0,4500.0,6.7,2024
+P0012,Apple iPhone 16 Pro Max 512GB,Smartphone,Apple,344999.0,8.0,512.0,4500.0,6.7,2024
+P0013,Samsung Galaxy S24 Ultra 128GB,Smartphone,Samsung,450000.0,12.0,128.0,5000.0,6.8,2024
+P0014,Samsung Galaxy S24 Ultra 256GB,Smartphone,Samsung,480000.0,12.0,256.0,5000.0,6.8,2024
+P0015,Samsung Galaxy S24+ 128GB,Smartphone,Samsung,400000.0,8.0,128.0,4800.0,6.6,2024
+P0016,Samsung Galaxy S24+ 256GB,Smartphone,Samsung,430000.0,8.0,256.0,4800.0,6.6,2024
+P0017,Samsung Galaxy S24 128GB,Smartphone,Samsung,350000.0,8.0,128.0,4000.0,6.1,2024
+P0018,Samsung Galaxy S24 256GB,Smartphone,Samsung,380000.0,8.0,256.0,4000.0,6.1,2024
+P0019,Samsung Galaxy Tab Active 5 128GB,Tablet,Samsung,150000.0,6.0,128.0,5050.0,8.0,2024
+P0020,OnePlus OnePlus 12 256GB,Smartphone,OnePlus,219999.0,12.0,256.0,5000.0,6.7,2024
+P0021,OnePlus OnePlus 12R 256GB,Smartphone,OnePlus,169999.0,12.0,256.0,4500.0,6.7,2024
+P0022,OnePlus OnePlus Open 256GB,Smartphone,OnePlus,299999.0,16.0,256.0,4800.0,7.8,2024
+P0023,OnePlus OnePlus Pad 2,Tablet,OnePlus,104999.0,8.0,,9510.0,11.61,2024
+P0024,OnePlus OnePlus Pad Pro,Tablet,OnePlus,169999.0,12.0,,11000.0,12.4,2024
+P0025,Vivo X200 128GB,Smartphone,Vivo,199999.0,12.0,128.0,6000.0,6.78,2024
+P0026,Vivo X200 256GB,Smartphone,Vivo,219999.0,12.0,256.0,6000.0,6.78,2024
+P0027,Vivo X200 Pro 256GB,Smartphone,Vivo,229999.0,16.0,256.0,6000.0,6.78,2024
+P0028,Vivo X200 Pro 512GB,Smartphone,Vivo,249999.0,16.0,512.0,6000.0,6.78,2024
+P0029,Vivo X200 Pro Mini 256GB,Smartphone,Vivo,189999.0,16.0,256.0,5700.0,6.31,2024
+P0030,Vivo V40e 128GB,Smartphone,Vivo,79999.0,8.0,128.0,4100.0,6.44,2024
+P0031,Vivo Y200 GT 128GB,Smartphone,Vivo,69999.0,12.0,128.0,5000.0,6.58,2024
+P0032,Vivo T3 5G 128GB,Smartphone,Vivo,59999.0,8.0,128.0,5000.0,6.67,2024
+P0033,Vivo Y100 5G 128GB,Smartphone,Vivo,54999.0,8.0,128.0,4500.0,6.38,2024
+P0034,Vivo S18 Pro 256GB,Smartphone,Vivo,99999.0,12.0,256.0,4700.0,6.56,2024
+P0035,Vivo V30 Pro 128GB,Smartphone,Vivo,89999.0,12.0,128.0,4500.0,6.44,2024
+P0036,Vivo iQOO 12 256GB,Smartphone,Vivo,109999.0,16.0,256.0,5000.0,6.78,2024
+P0037,Vivo Pad 4 Pro 256GB,Tablet,Vivo,94999.0,8.0,256.0,8040.0,12.9,2024
+P0038,iQOO Pad 2 256GB,Tablet,iQOO,79999.0,8.0,256.0,8040.0,12.3,2024
+P0039,iQOO Pad 2 Pro 256GB,Tablet,iQOO,89999.0,8.0,256.0,8040.0,12.3,2024
+P0040,Oppo Find X8 Pro 256GB,Smartphone,Oppo,249999.0,12.0,256.0,5000.0,6.8,2024
+P0041,Oppo Find X8 256GB,Smartphone,Oppo,199999.0,8.0,256.0,4800.0,6.7,2024
+P0042,Oppo Reno13 F 4G 256GB,Smartphone,Oppo,79999.0,8.0,256.0,5800.0,6.67,2025
+P0043,Oppo Reno13 F 256GB,Smartphone,Oppo,79999.0,8.0,256.0,5800.0,6.67,2025
+P0044,Oppo Reno13 Pro 512GB,Smartphone,Oppo,129999.0,12.0,512.0,5800.0,6.83,2025
+P0045,Oppo Reno13 256GB,Smartphone,Oppo,99999.0,12.0,256.0,5600.0,6.59,2025
+P0046,Oppo Reno12 F 4G 256GB,Smartphone,Oppo,69999.0,8.0,256.0,5000.0,6.7,2024
+P0047,Oppo Reno12 F 256GB,Smartphone,Oppo,69999.0,8.0,256.0,5000.0,6.7,2024
+P0048,Oppo Reno12 Pro 512GB,Smartphone,Oppo,119999.0,12.0,512.0,4600.0,6.74,2024
+P0049,Oppo Reno12 256GB,Smartphone,Oppo,89999.0,8.0,256.0,5000.0,6.7,2024
+P0050,Oppo Reno11 F 256GB,Smartphone,Oppo,79999.0,8.0,256.0,5000.0,6.7,2024
+P0051,Oppo Reno11 Pro 512GB,Smartphone,Oppo,109999.0,12.0,512.0,4600.0,6.74,2024
+P0052,Oppo A5 Pro 256GB,Smartphone,Oppo,89999.0,8.0,256.0,6000.0,6.7,2024
+P0053,Oppo A5 Pro 512GB,Smartphone,Oppo,99999.0,12.0,512.0,6000.0,6.7,2024
+P0054,Oppo A80 256GB,Smartphone,Oppo,79999.0,8.0,256.0,5100.0,6.67,2024
+P0055,Oppo A3 4G 128GB,Smartphone,Oppo,59999.0,4.0,128.0,5000.0,6.7,2024
+P0056,Oppo A3x 4G 128GB,Smartphone,Oppo,64999.0,4.0,128.0,5100.0,6.67,2024
+P0057,Oppo A3x 4G 256GB,Smartphone,Oppo,69999.0,6.0,256.0,5100.0,6.67,2024
+P0058,Oppo A3 128GB,Smartphone,Oppo,59999.0,4.0,128.0,5000.0,6.7,2024
+P0059,Oppo A3x 128GB,Smartphone,Oppo,64999.0,4.0,128.0,5100.0,6.67,2024
+P0060,Oppo A3x 256GB,Smartphone,Oppo,69999.0,6.0,256.0,5100.0,6.67,2024
+P0061,Oppo A60 128GB,Smartphone,Oppo,69999.0,8.0,128.0,5000.0,6.67,2024
+P0062,Oppo A60 256GB,Smartphone,Oppo,74999.0,8.0,256.0,5000.0,6.67,2024
+P0063,Oppo K12 Plus 256GB,Smartphone,Oppo,109999.0,8.0,256.0,6400.0,6.7,2024
+P0064,Oppo K12 Plus 512GB,Smartphone,Oppo,119999.0,12.0,512.0,6400.0,6.7,2024
+P0065,Oppo F27 128GB,Smartphone,Oppo,79999.0,8.0,128.0,5000.0,6.7,2024
+P0066,Oppo F27 256GB,Smartphone,Oppo,84999.0,8.0,256.0,5000.0,6.7,2024
+P0067,Oppo F27 Pro+ 256GB,Smartphone,Oppo,89999.0,8.0,256.0,5000.0,6.7,2024
+P0068,Oppo F27 Pro+ 512GB,Smartphone,Oppo,99999.0,12.0,512.0,5000.0,6.7,2024
+P0069,Oppo Pad 3 128GB,Tablet,Oppo,99999.0,8.0,128.0,9510.0,11.6,2024
+P0070,Oppo Pad 3 256GB,Tablet,Oppo,109999.0,12.0,256.0,9510.0,11.6,2024
+P0071,Oppo Pad 3 Pro 256GB,Tablet,Oppo,119999.0,12.0,256.0,9510.0,12.1,2024
+P0072,Oppo Pad 3 Pro 512GB,Tablet,Oppo,129999.0,16.0,512.0,9510.0,12.1,2024
+P0073,Oppo Find X7 Ultra 256GB,Smartphone,Oppo,199999.0,12.0,256.0,5000.0,6.82,2024
+P0074,Oppo Find X7 Ultra 512GB,Smartphone,Oppo,219999.0,16.0,512.0,5000.0,6.82,2024
+P0075,Oppo Find X7 256GB,Smartphone,Oppo,179999.0,12.0,256.0,5000.0,6.78,2024
+P0076,Oppo Find X7 512GB,Smartphone,Oppo,199999.0,16.0,512.0,5000.0,6.78,2024
+P0077,Oppo A40 128GB,Smartphone,Oppo,39999.0,4.0,128.0,5100.0,6.67,2024
+P0078,Oppo A40 256GB,Smartphone,Oppo,44999.0,6.0,256.0,5100.0,6.67,2024
+P0079,Realme GT 7 Pro 128GB,Smartphone,Realme,139999.0,12.0,128.0,6500.0,6.78,2024
+P0080,Realme GT 7 Pro 256GB,Smartphone,Realme,149999.0,16.0,256.0,6500.0,6.78,2024
+P0081,Realme 14 Pro+ 5G 256GB,Smartphone,Realme,94999.0,12.0,256.0,6000.0,6.83,2025
+P0082,Realme 14 Pro+ 5G 512GB,Smartphone,Realme,99999.0,12.0,512.0,6000.0,6.83,2025
+P0083,Realme 14 Pro 5G 128GB,Smartphone,Realme,79999.0,8.0,128.0,5800.0,6.7,2025
+P0084,Realme 14 Pro 5G 256GB,Smartphone,Realme,84999.0,8.0,256.0,5800.0,6.7,2025
+P0085,Realme 14x 5G 128GB,Smartphone,Realme,64999.0,6.0,128.0,5500.0,6.6,2025
+P0086,Realme 14x 5G 256GB,Smartphone,Realme,69999.0,8.0,256.0,5500.0,6.6,2025
+P0087,Realme 13+ 5G 128GB,Smartphone,Realme,59999.0,8.0,128.0,5000.0,6.5,2024
+P0088,Realme 13+ 5G 256GB,Smartphone,Realme,64999.0,8.0,256.0,5000.0,6.5,2024
+P0089,Realme 13 5G 128GB,Smartphone,Realme,49999.0,6.0,128.0,5000.0,6.6,2024
+P0090,Realme 13 5G 256GB,Smartphone,Realme,54999.0,8.0,256.0,5000.0,6.6,2024
+P0091,Realme 13 Pro 5G 128GB,Smartphone,Realme,74999.0,8.0,128.0,5200.0,6.7,2024
+P0092,Realme 13 Pro 5G 256GB,Smartphone,Realme,79999.0,12.0,256.0,5200.0,6.7,2024
+P0093,Realme 13 Pro+ 5G 256GB,Smartphone,Realme,94999.0,12.0,256.0,5500.0,6.78,2024
+P0094,Realme 13 Pro+ 5G 512GB,Smartphone,Realme,99999.0,16.0,512.0,5500.0,6.78,2024
+P0095,Realme P1 Speed 5G 128GB,Smartphone,Realme,54999.0,8.0,128.0,5100.0,6.7,2024
+P0096,Realme P1 Speed 5G 256GB,Smartphone,Realme,59999.0,12.0,256.0,5100.0,6.7,2024
+P0097,Realme P2 Pro 5G 256GB,Smartphone,Realme,89999.0,12.0,256.0,5500.0,6.78,2024
+P0098,Realme P2 Pro 5G 512GB,Smartphone,Realme,94999.0,16.0,512.0,5500.0,6.78,2024
+P0099,Realme P1 5G 128GB,Smartphone,Realme,44999.0,6.0,128.0,5000.0,6.6,2024
+P0100,Realme P1 5G 256GB,Smartphone,Realme,49999.0,8.0,256.0,5000.0,6.6,2024
+P0101,Realme P1 Pro 5G 128GB,Smartphone,Realme,59999.0,8.0,128.0,5200.0,6.7,2024
+P0102,Realme P1 Pro 5G 256GB,Smartphone,Realme,64999.0,12.0,256.0,5200.0,6.7,2024
+P0103,Realme Narzo 70 Turbo 5G 128GB,Smartphone,Realme,54999.0,8.0,128.0,5000.0,6.6,2024
+P0104,Realme Narzo 70 Turbo 5G 256GB,Smartphone,Realme,59999.0,8.0,256.0,5000.0,6.6,2024
+P0105,Realme Narzo N61 128GB,Smartphone,Realme,39999.0,6.0,128.0,5000.0,6.5,2024
+P0106,Realme Narzo N63 128GB,Smartphone,Realme,37999.0,6.0,128.0,5000.0,6.5,2024
+P0107,Realme Narzo N65 5G 128GB,Smartphone,Realme,47999.0,8.0,128.0,5000.0,6.6,2024
+P0108,Realme Narzo 70 5G 128GB,Smartphone,Realme,52999.0,8.0,128.0,5200.0,6.6,2024
+P0109,Realme C75 128GB,Smartphone,Realme,37999.0,6.0,128.0,5000.0,6.6,2024
+P0110,Realme C75 256GB,Smartphone,Realme,42999.0,8.0,256.0,5000.0,6.6,2024
+P0111,Realme C61 128GB,Smartphone,Realme,32999.0,4.0,128.0,5000.0,6.5,2024
+P0112,Realme C67 128GB,Smartphone,Realme,39999.0,6.0,128.0,5000.0,6.6,2024
+P0113,Realme C67 256GB,Smartphone,Realme,44999.0,8.0,256.0,5000.0,6.6,2024
+P0114,Realme C65 128GB,Smartphone,Realme,37999.0,6.0,128.0,5000.0,6.6,2024
+P0115,Realme C65 256GB,Smartphone,Realme,42999.0,8.0,256.0,5000.0,6.6,2024
+P0116,Realme C63 128GB,Smartphone,Realme,36999.0,6.0,128.0,5000.0,6.6,2024
+P0117,Realme Note 60x 128GB,Smartphone,Realme,47999.0,6.0,128.0,5200.0,6.6,2024
+P0118,Realme Note 60 128GB,Smartphone,Realme,49999.0,6.0,128.0,5200.0,6.6,2024
+P0119,Realme Note 60 256GB,Smartphone,Realme,54999.0,8.0,256.0,5200.0,6.6,2024
+P0120,Realme Note 50 128GB,Smartphone,Realme,42999.0,6.0,128.0,5000.0,6.5,2024
+P0121,Realme GT 7 128GB,Smartphone,Realme,124999.0,8.0,128.0,5200.0,6.8,2024
+P0122,Realme GT 7 256GB,Smartphone,Realme,139999.0,12.0,256.0,5200.0,6.8,2024
+P0123,Realme Neo 7 128GB,Smartphone,Realme,79999.0,8.0,128.0,5000.0,6.7,2024
+P0124,Realme Neo 7 256GB,Smartphone,Realme,94999.0,12.0,256.0,5000.0,6.7,2024
+P0125,Realme P2 Pro 5G 128GB,Smartphone,Realme,84999.0,8.0,128.0,5100.0,6.7,2024
+P0126,Realme TechLife Pad Neo 64GB,Tablet,Realme,59999.0,4.0,64.0,7200.0,10.5,2024
+P0127,Realme TechLife Pad Neo 128GB,Tablet,Realme,64999.0,6.0,128.0,7200.0,10.5,2024
+P0128,Xiaomi Xiaomi 15 Pro 256GB,Smartphone,Xiaomi,199999.0,12.0,256.0,6100.0,6.73,2024
+P0129,Xiaomi Xiaomi 15 Pro 512GB,Smartphone,Xiaomi,219999.0,16.0,512.0,6100.0,6.73,2024
+P0130,Xiaomi Xiaomi 15 Pro 1TB,Smartphone,Xiaomi,239999.0,16.0,1024.0,6100.0,6.73,2024
+P0131,Xiaomi Xiaomi 15 256GB,Smartphone,Xiaomi,179999.0,12.0,256.0,5400.0,6.36,2024
+P0132,Xiaomi Xiaomi 15 512GB,Smartphone,Xiaomi,199999.0,16.0,512.0,5400.0,6.36,2024
+P0133,Xiaomi Xiaomi 14T Pro 256GB,Smartphone,Xiaomi,169999.0,12.0,256.0,5000.0,6.67,2024
+P0134,Xiaomi Xiaomi 14T Pro 512GB,Smartphone,Xiaomi,189999.0,12.0,512.0,5000.0,6.67,2024
+P0135,Xiaomi Xiaomi 14T Pro 1TB,Smartphone,Xiaomi,209999.0,12.0,1024.0,5000.0,6.67,2024
+P0136,Xiaomi Xiaomi 14T 256GB,Smartphone,Xiaomi,149999.0,12.0,256.0,5000.0,6.67,2024
+P0137,Xiaomi Xiaomi 14T 512GB,Smartphone,Xiaomi,169999.0,12.0,512.0,5000.0,6.67,2024
+P0138,Xiaomi Redmi Note 14 Pro+ 5G 128GB,Smartphone,Xiaomi,89999.0,8.0,128.0,5110.0,6.67,2024
+P0139,Xiaomi Redmi Note 14 Pro+ 5G 256GB,Smartphone,Xiaomi,99999.0,12.0,256.0,5110.0,6.67,2024
+P0140,Xiaomi Redmi Note 14 Pro+ 5G 512GB,Smartphone,Xiaomi,109999.0,16.0,512.0,5110.0,6.67,2024
+P0141,Xiaomi Redmi Note 14 Pro 5G 128GB,Smartphone,Xiaomi,79999.0,8.0,128.0,5500.0,6.67,2024
+P0142,Xiaomi Redmi Note 14 Pro 5G 256GB,Smartphone,Xiaomi,89999.0,12.0,256.0,5500.0,6.67,2024
+P0143,Xiaomi Redmi Note 14 Pro 4G 128GB,Smartphone,Xiaomi,69999.0,6.0,128.0,5000.0,6.67,2024
+P0144,Xiaomi Redmi Note 14 Pro 4G 256GB,Smartphone,Xiaomi,79999.0,8.0,256.0,5000.0,6.67,2024
+P0145,Xiaomi Redmi Note 14 5G 128GB,Smartphone,Xiaomi,59999.0,6.0,128.0,5000.0,6.67,2024
+P0146,Xiaomi Redmi Note 14 5G 256GB,Smartphone,Xiaomi,69999.0,8.0,256.0,5000.0,6.67,2024
+P0147,Xiaomi Redmi Note 14 4G 128GB,Smartphone,Xiaomi,49999.0,4.0,128.0,5000.0,6.67,2024
+P0148,Xiaomi Redmi Note 14 4G 256GB,Smartphone,Xiaomi,59999.0,6.0,256.0,5000.0,6.67,2024
+P0149,Xiaomi Redmi 14C 5G 64GB,Smartphone,Xiaomi,39999.0,4.0,64.0,5000.0,6.5,2024
+P0150,Xiaomi Redmi 14C 5G 128GB,Smartphone,Xiaomi,44999.0,6.0,128.0,5000.0,6.5,2024
+P0151,Motorola Edge 50 Fusion 128GB,Smartphone,Motorola,139999.0,8.0,128.0,5000.0,6.7,2024
+P0152,Motorola Edge 50 Fusion 256GB,Smartphone,Motorola,159999.0,12.0,256.0,5000.0,6.7,2024
+P0153,Motorola Edge 50 Pro 128GB,Smartphone,Motorola,169999.0,8.0,128.0,4500.0,6.7,2024
+P0154,Motorola Edge 50 Pro 256GB,Smartphone,Motorola,189999.0,12.0,256.0,4500.0,6.7,2024
+P0155,Motorola One Vision 3 128GB,Smartphone,Motorola,39999.0,6.0,128.0,3500.0,6.3,2024
+P0156,Motorola One Vision 3 256GB,Smartphone,Motorola,44999.0,8.0,256.0,3500.0,6.3,2024
+P0157,Motorola Edge 50 Lite 128GB,Smartphone,Motorola,59999.0,6.0,128.0,5000.0,6.7,2024
+P0158,Motorola Edge 50 Lite 256GB,Smartphone,Motorola,64999.0,8.0,256.0,5000.0,6.7,2024
+P0159,Motorola Moto G75 5G 128GB,Smartphone,Motorola,89999.0,8.0,128.0,5000.0,6.78,2024
+P0160,Motorola Moto G75 5G 256GB,Smartphone,Motorola,99999.0,8.0,256.0,5000.0,6.78,2024
+P0161,Motorola Moto S50 128GB,Smartphone,Motorola,79999.0,8.0,128.0,4500.0,6.7,2024
+P0162,Motorola Moto S50 256GB,Smartphone,Motorola,89999.0,12.0,256.0,4500.0,6.7,2024
+P0163,Motorola Edge 50 Neo 256GB,Smartphone,Motorola,99999.0,8.0,256.0,4310.0,6.4,2024
+P0164,Motorola Edge 50 Neo 512GB,Smartphone,Motorola,109999.0,12.0,512.0,4310.0,6.4,2024
+P0165,Motorola Moto G55 128GB,Smartphone,Motorola,69999.0,8.0,128.0,5000.0,6.49,2024
+P0166,Motorola Moto G55 256GB,Smartphone,Motorola,79999.0,8.0,256.0,5000.0,6.49,2024
+P0167,Motorola Moto G35 128GB,Smartphone,Motorola,49999.0,4.0,128.0,5000.0,6.72,2024
+P0168,Motorola Moto G35 256GB,Smartphone,Motorola,59999.0,8.0,256.0,5000.0,6.72,2024
+P0169,Motorola Moto G45 128GB,Smartphone,Motorola,59999.0,6.0,128.0,5000.0,6.5,2024
+P0170,Motorola Moto G45 256GB,Smartphone,Motorola,69999.0,8.0,256.0,5000.0,6.5,2024
+P0171,Motorola Edge 50 256GB,Smartphone,Motorola,109999.0,8.0,256.0,4700.0,6.7,2024
+P0172,Motorola Edge 50 512GB,Smartphone,Motorola,119999.0,12.0,512.0,4700.0,6.7,2024
+P0173,Motorola Razr 50 Ultra 512GB,FoldablePhone,Motorola,249999.0,12.0,512.0,4000.0,6.9,2024
+P0174,Motorola Razr 50 256GB,FoldablePhone,Motorola,199999.0,8.0,256.0,3800.0,6.7,2024
+P0175,Motorola Moto G85 128GB,Smartphone,Motorola,79999.0,8.0,128.0,5000.0,6.67,2024
+P0176,Motorola Moto G85 256GB,Smartphone,Motorola,89999.0,12.0,256.0,5000.0,6.67,2024
+P0177,Motorola S50 Neo 256GB,Smartphone,Motorola,69999.0,8.0,256.0,4300.0,6.5,2024
+P0178,Motorola S50 Neo 512GB,Smartphone,Motorola,79999.0,12.0,512.0,4300.0,6.5,2024
+P0179,Motorola Moto E14 64GB,Smartphone,Motorola,29999.0,4.0,64.0,5000.0,6.5,2024
+P0180,Motorola Moto E14 128GB,Smartphone,Motorola,34999.0,4.0,128.0,5000.0,6.5,2024
+P0181,Motorola Edge 256GB,Smartphone,Motorola,109999.0,8.0,256.0,4700.0,6.7,2024
+P0182,Motorola Edge 512GB,Smartphone,Motorola,119999.0,12.0,512.0,4700.0,6.7,2024
+P0183,Motorola Moto X50 Ultra 512GB,Smartphone,Motorola,299999.0,12.0,512.0,5000.0,6.9,2024
+P0184,Motorola Moto G Stylus 5G 256GB,Smartphone,Motorola,69999.0,6.0,256.0,5000.0,6.8,2024
+P0185,Motorola Moto G Stylus 5G 512GB,Smartphone,Motorola,79999.0,8.0,512.0,5000.0,6.8,2024
+P0186,Motorola Edge 50 Ultra 512GB,Smartphone,Motorola,299999.0,12.0,512.0,5000.0,6.9,2024
+P0187,Huawei Pura 70,Smartphone,Huawei,169999.0,12.0,,4900.0,6.8,2024
+P0188,Huawei Pura 70 Pro,Smartphone,Huawei,189999.0,12.0,,5050.0,6.8,2024
+P0189,Huawei Pura 70 Pro+,Smartphone,Huawei,209999.0,12.0,,5050.0,6.8,2024
+P0190,Huawei Pura 70 Ultra,Smartphone,Huawei,229999.0,16.0,,5200.0,6.8,2024
+P0191,Huawei Mate 70,Smartphone,Huawei,179999.0,12.0,,4900.0,6.7,2024
+P0192,Huawei Mate 70 Pro,Smartphone,Huawei,199999.0,12.0,,5000.0,6.8,2024
+P0193,Huawei Mate 70 Pro+,Smartphone,Huawei,219999.0,12.0,,5000.0,6.8,2024
+P0194,Huawei Mate X6,Smartphone,Huawei,349999.0,12.0,,4800.0,7.93,2024
+P0195,Huawei Nova 12,Smartphone,Huawei,89999.0,8.0,,4500.0,6.7,2024
+P0196,Huawei Nova 12 Pro,Smartphone,Huawei,109999.0,8.0,,4500.0,6.78,2024
+P0197,Huawei Mate XT 256GB,Smartphone,Huawei,359999.0,12.0,256.0,5000.0,7.92,2024
+P0198,Huawei Mate XT 512GB,Smartphone,Huawei,389999.0,12.0,512.0,5000.0,7.92,2024
+P0199,Huawei Nova 13 256GB,Smartphone,Huawei,94999.0,8.0,256.0,4600.0,6.7,2024
+P0200,Huawei Nova 13 512GB,Smartphone,Huawei,109999.0,8.0,512.0,4600.0,6.7,2024
+P0201,Huawei Nova 13 Pro 256GB,Smartphone,Huawei,119999.0,8.0,256.0,4600.0,6.78,2024
+P0202,Huawei Nova 13 Pro 512GB,Smartphone,Huawei,134999.0,8.0,512.0,4600.0,6.78,2024
+P0203,Sony Xperia 1 VI 256GB,Smartphone,Sony,469999.0,12.0,256.0,5000.0,6.5,2024
+P0204,Sony Xperia 5 VI 128GB,Smartphone,Sony,349999.0,8.0,128.0,5000.0,6.1,2024
+P0205,Sony Xperia 10 VI 128GB,Smartphone,Sony,209999.0,6.0,128.0,5000.0,6.1,2024
+P0206,Huawei MatePad Pro 12.2 512GB,Tablet,Huawei,161500.0,12.0,512.0,10100.0,12.2,2024
+P0207,Huawei MatePad Pro 13.2 512GB,Tablet,Huawei,197000.0,12.0,512.0,10100.0,13.2,2024
+P0208,Google Pixel 8a 128GB,Smartphone,Google,149999.0,8.0,128.0,4385.0,6.1,2024
+P0209,Google Pixel 9 128GB,Smartphone,Google,189999.0,8.0,128.0,4600.0,6.3,2024
+P0210,Google Pixel 9 Pro 256GB,Smartphone,Google,259999.0,12.0,256.0,5050.0,6.7,2024
+P0211,Google Pixel 9 Pro XL 512GB,Smartphone,Google,299999.0,16.0,512.0,5250.0,6.8,2024
+P0212,Google Pixel 9 Pro Fold 512GB,FoldablePhone,Google,399999.0,16.0,512.0,5500.0,7.6,2024
+P0213,Tecno Spark Go 1S 64GB,Smartphone,Tecno,27999.0,4.0,64.0,5000.0,6.6,2024
+P0214,Tecno Megapad 11 256GB,Tablet,Tecno,69999.0,8.0,256.0,8000.0,11.0,2024
+P0215,Tecno Pop 9 4G 64GB,Smartphone,Tecno,22999.0,3.0,64.0,5000.0,6.52,2024
+P0216,Tecno Megapad 128GB,Tablet,Tecno,59999.0,6.0,128.0,7500.0,10.9,2024
+P0217,Tecno Camon 30S 256GB,Smartphone,Tecno,89999.0,8.0,256.0,5200.0,6.8,2024
+P0218,Tecno Spark 30C 5G 128GB,Smartphone,Tecno,39999.0,6.0,128.0,5000.0,6.6,2024
+P0219,Tecno Spark 30 5G 128GB,Smartphone,Tecno,42999.0,6.0,128.0,5000.0,6.6,2024
+P0220,Tecno Pop 9 64GB,Smartphone,Tecno,21999.0,3.0,64.0,5000.0,6.52,2024
+P0221,Tecno Spark 30 Pro 256GB,Smartphone,Tecno,54999.0,8.0,256.0,5200.0,6.8,2024
+P0222,Tecno Spark 30 128GB,Smartphone,Tecno,34999.0,4.0,128.0,5000.0,6.6,2024
+P0223,Tecno Phantom V Fold2 512GB,FoldablePhone,Tecno,399999.0,12.0,512.0,5500.0,7.85,2024
+P0224,Tecno Phantom V Flip2 256GB,FoldablePhone,Tecno,159999.0,8.0,256.0,4300.0,6.9,2024
+P0225,Tecno Pova 6 Neo 5G 256GB,Smartphone,Tecno,69999.0,8.0,256.0,6000.0,6.8,2024
+P0226,Tecno Spark 30C 128GB,Smartphone,Tecno,32999.0,4.0,128.0,5000.0,6.6,2024
+P0227,Tecno Spark Go 1 64GB,Smartphone,Tecno,22999.0,3.0,64.0,5000.0,6.52,2024
+P0228,Tecno Camon 30S Pro 512GB,Smartphone,Tecno,159999.0,12.0,512.0,5200.0,6.9,2024
+P0229,Tecno Spark 20P 128GB,Smartphone,Tecno,37999.0,4.0,128.0,5000.0,6.6,2024
+P0230,Tecno Spark 20 Pro 5G 256GB,Smartphone,Tecno,59999.0,8.0,256.0,5200.0,6.8,2024
+P0231,Tecno Pova 6 Neo 256GB,Smartphone,Tecno,55999.0,8.0,256.0,6000.0,6.8,2024
+P0232,Tecno Camon 30 Premier 512GB,Smartphone,Tecno,179999.0,12.0,512.0,5200.0,6.9,2024
+P0233,Tecno Camon 30 Pro 512GB,Smartphone,Tecno,129999.0,12.0,512.0,5200.0,6.8,2024
+P0234,Tecno Camon 30 5G 256GB,Smartphone,Tecno,89999.0,8.0,256.0,5000.0,6.7,2024
+P0235,Tecno Camon 30 128GB,Smartphone,Tecno,69999.0,6.0,128.0,5000.0,6.7,2024
+P0236,Tecno Pova 6 Pro 512GB,Smartphone,Tecno,159999.0,12.0,512.0,6000.0,6.9,2024
+P0237,Tecno Spark 20 Pro+ 256GB,Smartphone,Tecno,54999.0,8.0,256.0,5200.0,6.8,2024
+P0238,Tecno Spark 20 Pro 128GB,Smartphone,Tecno,39999.0,6.0,128.0,5000.0,6.6,2024
+P0239,Tecno Spark 20 128GB,Smartphone,Tecno,34999.0,4.0,128.0,5000.0,6.6,2024
+P0240,Tecno Spark 20C 128GB,Smartphone,Tecno,32999.0,4.0,128.0,5000.0,6.6,2024
+P0241,Tecno Spark Go 2024 64GB,Smartphone,Tecno,22999.0,3.0,64.0,5000.0,6.52,2024
+P0242,Tecno Pop 8 64GB,Smartphone,Tecno,21999.0,3.0,64.0,5000.0,6.52,2024
+P0243,Tecno Camon 20s Pro 5G 512GB,Smartphone,Tecno,159999.0,12.0,512.0,5200.0,6.9,2024
+P0244,Tecno Camon 20s Pro 256GB,Smartphone,Tecno,129999.0,12.0,256.0,5200.0,6.9,2024
+P0245,Tecno Camon 20s 256GB,Smartphone,Tecno,79999.0,8.0,256.0,5000.0,6.7,2024
+P0246,Tecno Camon 20 Premier 512GB,Smartphone,Tecno,149999.0,12.0,512.0,5200.0,6.8,2024
+P0247,Tecno Camon 20 Pro 5G 256GB,Smartphone,Tecno,89999.0,8.0,256.0,5000.0,6.7,2024
+P0248,Tecno Camon 20 Pro 128GB,Smartphone,Tecno,69999.0,6.0,128.0,5000.0,6.7,2024
+P0249,Tecno Camon 20 128GB,Smartphone,Tecno,69999.0,6.0,128.0,5000.0,6.7,2024
+P0250,Tecno Pova 5G 512GB,Smartphone,Tecno,119999.0,8.0,512.0,6000.0,6.9,2024
+P0251,Tecno Pova 5 256GB,Smartphone,Tecno,59999.0,8.0,256.0,6000.0,6.8,2024
+P0252,Infinix Xpad,Tablet,Infinix,54999.0,6.0,,7000.0,10.1,2024
+P0253,Infinix Xpad 5G,Tablet,Infinix,79999.0,8.0,,8000.0,10.4,2024
+P0254,Infinix Xpad Lite,Tablet,Infinix,39999.0,4.0,,6000.0,9.7,2024
+P0255,Infinix Xpad Pro,Tablet,Infinix,99999.0,12.0,,9000.0,11.0,2024
+P0256,Infinix Hot 50,Smartphone,Infinix,39999.0,6.0,,5000.0,6.78,2024
+P0257,Infinix Hot 50i,Smartphone,Infinix,32999.0,4.0,,5000.0,6.6,2024
+P0258,Infinix Hot 50 5G,Smartphone,Infinix,48999.0,8.0,,5200.0,6.78,2024
+P0259,Infinix Hot 50 Pro,Smartphone,Infinix,45999.0,8.0,,5000.0,6.8,2024
+P0260,Infinix Hot 50 Pro+,Smartphone,Infinix,64999.0,12.0,,5300.0,6.9,2024
+P0261,Infinix GT 20 Pro,Smartphone,Infinix,89999.0,12.0,,5500.0,6.9,2024
+P0262,Infinix Note 40X 5G,Smartphone,Infinix,64999.0,8.0,,5200.0,6.8,2024
+P0263,Infinix Note 40S,Smartphone,Infinix,42999.0,8.0,,5000.0,6.78,2024
+P0264,Infinix Note 40 5G,Smartphone,Infinix,54999.0,8.0,,5200.0,6.8,2024
+P0265,Infinix Note 40 Pro 5G,Smartphone,Infinix,72999.0,12.0,,5300.0,6.8,2024
+P0266,Infinix Note 40 Racing Edition,Smartphone,Infinix,89999.0,12.0,,5500.0,6.9,2024
+P0267,Infinix Zero 40,Smartphone,Infinix,69999.0,12.0,,5000.0,6.78,2024
+P0268,Infinix Zero 40 5G,Smartphone,Infinix,74999.0,12.0,,5000.0,6.78,2024
+P0269,Infinix Zero Flip,FoldablePhone,Infinix,89999.0,8.0,,4500.0,6.7,2024
+P0270,Infinix Note 40,Smartphone,Infinix,45999.0,8.0,,5000.0,6.78,2024
+P0271,Infinix Note 40 Pro,Smartphone,Infinix,59999.0,12.0,,5000.0,6.78,2024
+P0272,Honor Magic6,Smartphone,Honor,219999.0,8.0,,5200.0,6.81,2024
+P0273,Honor Magic6 Pro,Smartphone,Honor,269999.0,12.0,,5500.0,6.81,2024
+P0274,Honor Magic6 Ultimate,Smartphone,Honor,319999.0,16.0,,5550.0,6.81,2024
+P0275,Honor Magic V2,Smartphone,Honor,389999.0,12.0,,5000.0,7.92,2024
+P0276,Honor Magic7,Smartphone,Honor,219999.0,8.0,,5200.0,6.81,2024
+P0277,Honor Magic7 Pro,Smartphone,Honor,269999.0,12.0,,5500.0,6.81,2024
+P0278,Honor Magic7 Ultimate,Smartphone,Honor,319999.0,16.0,,5550.0,6.81,2024
+P0279,Honor Magic V3,Smartphone,Honor,389999.0,12.0,,5000.0,7.92,2024
+P0280,Honor Pad 9,Tablet,Honor,84999.0,8.0,,8300.0,12.1,2024
+P0281,Honor Pad 9 Pro,Tablet,Honor,109999.0,12.0,,9000.0,12.6,2024
+P0282,Honor MagicPad 2,Tablet,Honor,179999.0,16.0,,10500.0,13.2,2024
+P0283,Honor Pad X9 Pro,Tablet,Honor,79999.0,8.0,,8000.0,11.6,2024
+P0284,Honor Pad V9,Tablet,Honor,129999.0,8.0,,8500.0,12.1,2024
+P0285,Honor Pad GT Pro,Tablet,Honor,199999.0,12.0,,10500.0,13.5,2024
+P0286,Honor Pad X10,Tablet,Honor,74999.0,6.0,,8850.0,12.1,2024
+P0287,Honor Pad X10 Pro,Tablet,Honor,94999.0,8.0,,9000.0,12.6,2024
+P0288,Honor MagicPad 3,Tablet,Honor,149999.0,12.0,,10500.0,13.0,2024
+P0289,Honor Pad V10,Tablet,Honor,129999.0,8.0,,8500.0,12.1,2024
+P0290,POCO X6 128GB,Smartphone,POCO,59999.0,6.0,128.0,5000.0,6.67,2024
+P0291,POCO X6 Pro 256GB,Smartphone,POCO,69999.0,8.0,256.0,5000.0,6.67,2024
+P0292,POCO F6 128GB,Smartphone,POCO,89999.0,6.0,128.0,5000.0,6.67,2024
+P0293,POCO F6 Pro 256GB,Smartphone,POCO,109999.0,8.0,256.0,5160.0,6.67,2024
+P0294,POCO C65 64GB,Smartphone,POCO,24999.0,4.0,64.0,5000.0,6.5,2024
+P0295,POCO X7 128GB,Smartphone,POCO,64999.0,6.0,128.0,5000.0,6.67,2025
+P0296,POCO X7 Pro 256GB,Smartphone,POCO,79999.0,8.0,256.0,6000.0,6.67,2025
+P0297,POCO M7 5G 128GB,Smartphone,POCO,39999.0,6.0,128.0,5110.0,6.67,2024
+P0298,Poco Pad 5G 128GB,Tablet,Poco,66220.0,8.0,128.0,10000.0,12.1,2024
+P0299,Poco Pad 5G 256GB,Tablet,Poco,71220.0,8.0,256.0,10000.0,12.1,2024
+P0300,Samsung Galaxy Z Fold6 256GB,FoldablePhone,Samsung,604999.0,12.0,256.0,4400.0,7.6,2024
+P0301,Samsung Galaxy Z Fold6 512GB,FoldablePhone,Samsung,544999.0,12.0,512.0,4400.0,7.6,2024
