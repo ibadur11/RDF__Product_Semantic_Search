@@ -1,6 +1,6 @@
 import pandas as pd, re
 d = pd.read_csv("mobiles_raw.csv", encoding="latin1")
-d = d[d["Launched Year"] >= 2024]
+d = d[d["Launched Year"] >= 2023]
 num = lambda s: float(re.search(r"[\d.]+", str(s).replace(",", "")).group()) if re.search(r"\d", str(s)) else None
 rows = []
 for _, r in d.iterrows():

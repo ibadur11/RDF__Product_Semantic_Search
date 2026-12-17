@@ -6,7 +6,7 @@ Follow STEPS.md. Check which steps are finished and do the next one. Do not inve
 
 ## Steps
 1. Setup: `pip install -r requirements.txt`
-2. Dataset: `python prepare_data.py` turns mobiles_raw.csv (930 records) into products.csv (301 records, 2024–2025).
+2. Dataset: `python prepare_data.py` turns mobiles_raw.csv (930 records) into products.csv (483 records, 2023–2025).
 3. Ontology (TBox): class hierarchy with rdfs:subClassOf, e.g. FoldablePhone < Smartphone < MobileDevice < Product.
 4. Instances (ABox): each CSV row becomes RDF triples (name, brand, price, RAM, storage, battery, year). Saved as products.ttl.
 5. Synonyms: skos:altLabel ("mobile" = smartphone).
@@ -19,5 +19,5 @@ Follow STEPS.md. Check which steps are finished and do the next one. Do not inve
 12. Viva: be able to explain triple, TBox/ABox, subclass inference, SPARQL, SKOS, limitations.
 
 ## Limitations to state
-Rule-based query parsing (no typo handling or machine learning), only 12 records from 2025 and none from 2026, third-party data copy, no user ratings, small ontology.
+Rule-based query parsing (no typo handling or machine learning), only 12 records from 2025 and none from 2026, with 2023 included to cover budget models, third-party data copy, no user ratings, small ontology.
 The subclass reasoning is done by a SPARQL property path, not by an OWL reasoner.
