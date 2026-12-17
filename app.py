@@ -9,6 +9,6 @@ if query:
     rows, q = search(g, query)
     st.write(f"{len(rows)} result(s)")
     if rows:
-        st.dataframe(rows)
+        st.dataframe(rows, hide_index=True, height=min(38 + 35 * len(rows), 600))
     with st.expander("Generated SPARQL query"):
         st.code(q, language="sparql")
